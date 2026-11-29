@@ -1,3 +1,7 @@
+# PNT Selenium Bootcamp 2022
+
+A Java browser-testing training project using Selenium, Maven, and TestNG. The original bootcamp instructions below describe the modules, browser interaction exercises, and test setup.
+
 # 2022 Winter Weekend | Selenium Bootcamp
 
 
@@ -137,4 +141,3 @@ named `driverSetup (@BeforeMethod)`, has an optional parameter `URL`, with the v
 
 
 #### ***ENJOY THE PROCESS & GOOD LUCK!***
-
