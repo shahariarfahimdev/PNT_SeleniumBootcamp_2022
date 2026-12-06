@@ -141,3 +141,9 @@ named `driverSetup (@BeforeMethod)`, has an optional parameter `URL`, with the v
 
 
 #### ***ENJOY THE PROCESS & GOOD LUCK!***
+
+## Portfolio navigation
+
+**Applied training · Project 15 of 27.** Browser automation training using Selenium and TestNG.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
